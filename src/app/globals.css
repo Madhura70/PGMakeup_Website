@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #0A0908;
+  --foreground: #F5F2EB;
+  
+  --gold-light: #F4EFE6;
+  --gold-primary: #D4BC96;
+  --gold-dark: #A48B69;
+  
+  --card-bg: #12110F;
+  --border-color: #24221E;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0908;
+}
+::-webkit-scrollbar-thumb {
+  background: #24221E;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4BC96;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #F4EFE6 0%, #D4BC96 50%, #A48B69 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-hover {
+  transition: all 0.3s ease;
+}
+.gold-border-hover:hover {
+  border-color: #D4BC96;
+  box-shadow: 0 0 15px rgba(212, 188, 150, 0.1);
+}
